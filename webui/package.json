@@ -40,7 +40,7 @@
     "react-dom": "^18.2.0",
     "react-dropzone": "14.2.3",
     "react-icons": "^4.12.0",
-    "react-ipynb-renderer": "^2.2.1",
+    "react-ipynb-renderer": "^2.3.2",
     "react-leaflet": "^4.2.1",
     "react-markdown": "^8.0.7",
     "react-router-dom": "^6.20.1",
